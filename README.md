@@ -45,7 +45,7 @@ A modern, responsive school website built with Next.js and Tailwind CSS.
 ✔ Fully responsive UI  
 ✔ Clean and modern design  
 
-👉 Repository: [banyan-british-school](https://github.com/mahbub-mahi)
+👉 Repository: [banyan-british-school](https://github.com/mahbub-mahi/banyan-british-school)
 
 ---
 
